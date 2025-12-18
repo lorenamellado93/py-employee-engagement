@@ -1,9 +1,10 @@
 from typing import List, Dict, Optional
 from ..models.employee import Employee
 from ..persistence.repository import EmployeeRepository
-from .crud.employee_creator import EmployeeCreator
-from .crud.employee_reader import EmployeeReader
-from .crud.employee_updater import EmployeeUpdater
+from .employee_crud.employee_creator import EmployeeCreator
+from .employee_crud.employee_reader import EmployeeReader
+from .employee_crud.employee_updater import EmployeeUpdater
+from .employee_crud.employee_deleter import EmployeeDeleter
 
 class EmployeeService:
     def __init__(self, repository: EmployeeRepository):
@@ -11,6 +12,7 @@ class EmployeeService:
         self.creator = EmployeeCreator(repository)
         self.reader = EmployeeReader(repository)
         self.updater = EmployeeUpdater(repository)
+        self.deleter = EmployeeDeleter(repository)
 
     def get_all_employees_summary(self) -> List[Dict[str, str]]:
         """
@@ -29,3 +31,6 @@ class EmployeeService:
 
     def find_employees_by_query(self, query: str) -> List[Employee]:
         return self.reader.find_employees_by_query(query)
+
+    def delete_employee(self, employee_id: int) -> bool:
+        return self.deleter.delete_employee(employee_id)

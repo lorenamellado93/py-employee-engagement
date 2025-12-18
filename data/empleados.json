@@ -77,19 +77,6 @@
     ]
   },
   {
-    "id": 6,
-    "nombre": "Lucía Fernández",
-    "cargo": "Diseñadora UX/UI",
-    "contratos": [
-      {
-        "id": 8,
-        "fecha_inicio": "2023-07-01",
-        "salario": 38000,
-        "fecha_fin": null
-      }
-    ]
-  },
-  {
     "id": 7,
     "nombre": "Miguel Torres",
     "cargo": "QA Tester",
@@ -572,6 +559,19 @@
         "id": 45,
         "fecha_inicio": "2026.01.23",
         "salario": 45000.0,
+        "fecha_fin": null
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "nombre": "Fernando García",
+    "cargo": "Desarrollador Front",
+    "contratos": [
+      {
+        "id": 46,
+        "fecha_inicio": "2026.01.23",
+        "salario": 28000.0,
         "fecha_fin": null
       }
     ]
