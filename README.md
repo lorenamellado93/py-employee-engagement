@@ -30,21 +30,53 @@ Este proyecto es una aplicación de consola desarrollada en Python para administ
 
 ## 🛠️ Instalación y Uso
 
+### Requisitos
+
+- Python 3.x instalado.
+
 ### Ejecutar la Aplicación
 
-Para iniciar el sistema, ejecuta:
+Para iniciar el sistema, use el siguiente comando desde la raíz del proyecto:
 
 ```bash
-python3 src/main.py
+python3 main.py
 ```
 
 ### Ejecutar las Pruebas
 
-El proyecto incluye una suite de pruebas unitarias utilizando el módulo estándar `unittest`. Para ejecutarlas:
+Para correr la suite de pruebas unitarias:
 
 ```bash
 PYTHONPATH=. python3 -m unittest discover tests
 ```
+
+## 📖 Guía de Navegación (Menús)
+
+La aplicación utiliza un sistema de menús interactivos para facilitar la gestión:
+
+### 1. Menú Principal
+
+- **Listar empleados**: Muestra una tabla resumen con ID, Nombre y Cargo.
+- **Agregar empleado**: Formulario interactivo para registrar un nuevo empleado y, opcionalmente, su primer contrato.
+- **Actualizar empleado**: Permite buscar un empleado y acceder a su **Submenú de Edición**.
+- **Eliminar empleado**: Busca y elimina de forma permanente a un empleado tras confirmación.
+- **Buscar empleado**: Muestra el perfil detallado y el historial completo de contratos.
+- **Filtrar contratos**: Acceso al listado global de contratos y su **Submenú de Gestión**.
+
+### 2. Submenú de Edición de Empleado
+
+Al seleccionar "Actualizar empleado", podrá:
+
+- **Modificar Nombre/Cargo**: Actualiza los datos básicos.
+- **Registrar Nuevo Contrato**: Permite añadir un contrato nuevo. Si ya existe uno activo, el sistema solicitará cerrarlo primero ingresando una fecha de fin.
+
+### 3. Submenú de Filtrado y Edición de Contratos
+
+Al seleccionar "Filtrar contratos", podrá elegir entre Activos o Vencidos. Tras ver la lista, podrá:
+
+- **Seleccionar un contrato** por su número de índice.
+- **Editar Salario**: Actualiza la remuneración del contrato seleccionado.
+- **Editar Fecha de Fin**: Permite establecer o cambiar la fecha de finalización (lo que puede cambiar el estado de activo a vencido).
 
 ## 🧪 Pruebas Implementadas
 
